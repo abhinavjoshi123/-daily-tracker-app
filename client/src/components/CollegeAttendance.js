@@ -16,6 +16,7 @@ function formatHours(h) {
 }
 
 const TARGET_HOURS_PER_SESSION = 3; // standard 3-hour college session
+const STATUS_COLORS = { present: 'badge-green', absent: 'badge-red', late: 'badge-yellow' };
 
 export default function CollegeAttendance() {
   const [records, setRecords] = useState([]);
